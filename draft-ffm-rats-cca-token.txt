@@ -5,12 +5,12 @@
 Network Working Group                                           S. Frost
 Internet-Draft                                               Arm Limited
 Intended status: Informational                                T. Fossati
-Expires: 29 May 2027                                              Nvidia
+Expires: 3 June 2027                                              Nvidia
                                                             Y. Deshpande
                                                              Arm Limited
                                                               G. Mandyam
                                               Advanced Micro Devices Inc
-                                                        25 November 2026
+                                                        30 November 2026
 
 
   Arm's Confidential Compute Architecture Reference Attestation Token
@@ -51,7 +51,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 29 May 2027.
+   This Internet-Draft will expire on 3 June 2027.
 
 Copyright Notice
 
@@ -284,7 +284,7 @@ Table of Contents
    The Realm Management Monitor (RMM) is the top layer Attesting
    Environment.  It attests to the initial memory content of each Realm
    that is executed on a CCA platform, any dynamic measurements provided
-   by Realm guest code and aditional evidence about the state of a
+   by Realm guest code and additional evidence about the state of a
    Realm.
 
    The HES (Hardware Enforced Security) is the bottom layer Attesting
@@ -366,7 +366,7 @@ Table of Contents
 
    The RAK keypair is derived within the HES.  The RAK is transferred
    over a trusted channel to the RMM.  The platform evidence include a
-   claim containg a hash of the RAK public key.  The platform evidence
+   claim containing a hash of the RAK public key.  The platform evidence
    is signed using the CCA Platform Attestation Key (CPAK).
 
    The CCA Evidence produced in delegated mode comprises two separately
@@ -845,7 +845,7 @@ cca-token-CMW = {
    present.
 
    The [EAT] eat_nonce (claim key 10) is used.  Since the EAT nonce
-   claim offers flexiblity for different attestation technologies, this
+   claim offers flexibility for different attestation technologies, this
    specifications applies the following constraints to the nonce-type:
 
    *  The length MUST be either 32, 48, or 64 bytes.
@@ -1716,7 +1716,7 @@ arm-platform-tbb-rotpk = (
    Relying Party to demonstrate freshness of the generated token.
 
    The EAT [EAT] nonce (claim key 10) is used.  Since the EAT nonce
-   claim offers flexiblity for different attestation technologies, this
+   claim offers flexibility for different attestation technologies, this
    specification applies the following constraints to the nonce-type:
 
    *  The length MUST be 64 bytes.
