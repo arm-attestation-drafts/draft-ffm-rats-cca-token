@@ -242,7 +242,7 @@ Both arrangements implement a "layered attester" ({{Section 3.2 of RFC9334}}) wi
 
 The Realm Management Monitor (RMM) is the top layer Attesting Environment.
 It attests to the initial memory content of each Realm that is executed on a CCA platform, any dynamic measurements provided by Realm guest code
-and aditional evidence about the state of a Realm.
+and additional evidence about the state of a Realm.
 
 The HES (Hardware Enforced Security) is the bottom layer Attesting Environment, which acts as the CCA platform hardware RoT.
 It attests to the executables and configuration contents of the "Monitor Security Domain", which includes the RMM, as well as the identity, configuration and state of the CCA platform. This produces a set of claims forming the CCA Platform evidence.
@@ -271,7 +271,7 @@ The structure of the CCA delegated Attester is illustrated in {{fig-cca-delegate
 In the delegated model, the RMM uses its own private key called RAK (Realm Attestation Key) to sign the claims regarding the requesting Realm.
 
 The RAK keypair is derived within the HES. The RAK is transferred over a trusted channel to the RMM.
-The platform evidence include a claim containg a hash of the RAK public key. The platform evidence is signed using the CCA Platform Attestation Key (CPAK).
+The platform evidence include a claim containing a hash of the RAK public key. The platform evidence is signed using the CCA Platform Attestation Key (CPAK).
 
 The CCA Evidence produced in delegated mode comprises two separately signed EATs, one for the platform, another for the realm, wrapped in a CMW {{CMW}} collection.
 The intra-collection binding is detailed in {{sec-token-binding}}.
@@ -476,7 +476,7 @@ This claim is OPTIONAL in a CCA Platform attestation token.
 
 See {{sec-token-binding-compatibility}} for further details on when the claim may be present.
 
-The {{EAT}} `eat_nonce` (claim key 10) is used.  Since the EAT nonce claim offers flexiblity for different
+The {{EAT}} `eat_nonce` (claim key 10) is used.  Since the EAT nonce claim offers flexibility for different
 attestation technologies, this specifications applies the following constraints to the `nonce-type`:
 
 * The length MUST be either 32, 48, or 64 bytes.
@@ -1045,7 +1045,7 @@ The Realm state claims for the direct attestation model are as follows.
 
 The CCA Realm challenge is used to carry a challenge provided by the Relying Party to demonstrate freshness of the generated token.
 
-The EAT {{EAT}} `nonce` (claim key 10) is used.  Since the EAT nonce claim offers flexiblity for different
+The EAT {{EAT}} `nonce` (claim key 10) is used.  Since the EAT nonce claim offers flexibility for different
 attestation technologies, this specification applies the following constraints
  to the `nonce-type`:
 
